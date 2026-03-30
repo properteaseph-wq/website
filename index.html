@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Philippines Zonal Value Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Philippines Zonal Value Finder</h1>
+      <p>
+        Browse all Philippine regions and provinces, then jump to official BIR
+        zonal valuation sources.
+      </p>
+      <div class="actions">
+        <a href="https://www.bir.gov.ph/zonal-values" target="_blank" rel="noopener noreferrer">Open Official BIR Zonal Values</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls">
+        <input id="search" type="search" placeholder="Search province, city, municipality, or region..." />
+        <p id="resultCount"></p>
+      </section>
+
+      <section>
+        <h2>Coverage: Entire Philippines</h2>
+        <div id="regionGrid" class="region-grid"></div>
+      </section>
+
+      <section class="notes">
+        <h3>How to download zonal valuation files from BIR</h3>
+        <ol>
+          <li>Open the official BIR Zonal Values page.</li>
+          <li>Select the Revenue Region and RDO for your property location.</li>
+          <li>Download the corresponding PDF schedule of zonal values.</li>
+          <li>Use the latest revision number and date published by BIR.</li>
+        </ol>
+        <p>
+          Tip: Use the “Search BIR files” button per province to find matching
+          RDO PDFs hosted on <code>bir-cdn.bir.gov.ph</code>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Data scope: all Philippine regions and provinces. Zonal value schedules
+        are published and maintained by the Bureau of Internal Revenue (BIR).
+      </p>
+    </footer>
+
+    <script src="data/philippines-locations.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
